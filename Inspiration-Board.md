@@ -1,6 +1,7 @@
 # Here is referenced to all inspiration for my portfolio:
 
 **Animation inspo:**
+
 [https://garden-eight.com/](https://garden-eight.com/)
 
 **Color palette inspo:**
