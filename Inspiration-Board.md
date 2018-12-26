@@ -11,3 +11,6 @@
 [https://medium.com/@uiuxlab/10-page-transition-effects-trends-for-web-developer-in-2018-c07df6d1f747](https://medium.com/@uiuxlab/10-page-transition-effects-trends-for-web-developer-in-2018-c07df6d1f747)
 
 [https://codeburst.io/create-a-revealing-animation-with-anime-js-25a49bc98cd7](https://codeburst.io/create-a-revealing-animation-with-anime-js-25a49bc98cd7)
+
+Container animation: 
+[https://css-tricks.com/animate-a-container-on-mouse-over-using-perspective-and-transform/](https://css-tricks.com/animate-a-container-on-mouse-over-using-perspective-and-transform/)
